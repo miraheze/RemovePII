@@ -1,0 +1,29 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"removepii-desc": "ذاتی سُن٘ڄاݨ جوڳی معلومات ہٹاوݨ سن٘ڄالݨ کیتے خاص صفحے، Special:GenerateRandomHash تے Special:RemovePII بݨیندے۔",
+	"generaterandomhash": "بے ترتیب ہیش بݨاؤ",
+	"removepii": "PII ہٹاوو",
+	"action-generate-random-hash": "بے ترتیب ہیش بݨاؤ",
+	"action-handle-pii": "ذاتی سُن٘ڄاݨ جوڳی معلومات سن٘ڄالو/ہٹاؤ",
+	"right-generate-random-hash": "ورتݨ آلے دے ناں دے بے ترتیب ہیش بݨاؤ",
+	"right-handle-pii": "ذاتی سُن٘ڄاݨ جوڳی معلومات سن٘ڄالو/ہٹاؤ",
+	"removepii-hash-length-help": "بݨائے ڳئے ہیش وچ حروف دی ڳنتری لکھو۔ گھٹ توں گھٹ 8، ودھ توں ودھ 32",
+	"removepii-hash-prefix-help": "ہیش بݨاوݨ کیتے اڳیتے ورتݨ کیتے مناسب چناؤ ہیٹھ آلی فہرست توں چݨو۔",
+	"removepii-oldname-label": "پراݨا ورتݨ آلے دا ناں:",
+	"removepii-newname-label": "نواں ورتݨ آلے دا ناں:",
+	"removepii-dpa_id-label": "DPA شناخت:",
+	"removepii-action-label": "اوہ کم چݨو جیہڑا تساں کرݨ چاہندے ہیوے۔",
+	"removepii-action-help": "ناں بدلݨ '''ہمیشہ''' RemovePII توں پہلے کرݨے چاہیدن۔ RemovePII ورتݨ آلے دا عالمی کھاتہ وی بند کر ݙیسی۔",
+	"removepii-warning-irreversible": "'''خبردار:''' تساں RemovePII کم کرݨ آلے ہیوے۔ اِیہ عمل واپس کائنی تھی سڳدا۔ مہربانی کر کے اڳوں ودھݨ توں پہلے پک کر گھنو جو تہاݙے کول معلومات ٹھیک ہن۔",
+	"removepii-wiki-disabled": "RemovePII اِیں وکی تے بند کر ݙتا ڳیا ہے۔ ہݨ اِیہ صرف مرکزی وکی تے فعال ہووݨ کیتے ترتیب ݙتا ڳیا ہے۔ تساں کوں اِینکوں اُتھوں شروع کرݨا چاہیدا ہے۔",
+	"removepii-success": "کامیابی نال جمع کرا ݙتا ڳیا۔",
+	"removepii-centralauth-notinstalled": "CentralAuth ایکسٹینشن نصب کائنی۔",
+	"removepii-log-name": "RemovePII لاگ",
+	"removepii-log-header": "اِیہ سارے RemovePII کماں دا بنیادی لاگ ہے۔",
+	"removepii-invalid-dpa": "متعلقہ DPA درخواست دی تصدیق کائنی تھی سڳدی۔ یا تاں سرور کوں مشکل پیش آندی پئی ہے تے اساں اینڈ پوائنٹ نال جُڑ کائنی سڳدے، یا ݙتا ڳیا پراݨا ورتݨ آلے دا ناں متعلقہ DPA درخواست وچ ݙتے ڳئے درخواست گزار دے ورتݨ آلے دے ناں نال کائنی ملدا۔",
+	"logentry-removepii-action": "$1 ہک ورتݨ آلے توں ذاتی سُن٘ڄاݨ جوڳی معلومات ہٹائی۔"
+}
